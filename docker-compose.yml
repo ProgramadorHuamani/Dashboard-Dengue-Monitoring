@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  vigidengue:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: vigidengue_app
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
+    volumes:
+      - ./src/data/clean:/app/src/data/clean

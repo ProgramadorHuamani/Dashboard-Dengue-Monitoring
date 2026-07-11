@@ -1,0 +1,22 @@
+# Raw Data (Too large for GitHub)
+src/data/dengue_minsa.csv
+src/data/renipress.csv
+
+# Clean Data (Optional: If you want to regenerate them on server, but recommended to keep them for deployment)
+# src/data/clean/
+
+# Python environment & cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Streamlit configuration (if any)
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db

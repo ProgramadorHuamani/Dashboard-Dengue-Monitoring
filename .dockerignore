@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.github/
+.ipynb_checkpoints/
+scratch/
+docs/
+src/data/*.csv
+src/location/
